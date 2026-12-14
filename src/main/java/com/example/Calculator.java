@@ -16,9 +16,15 @@ public class Calculator {
     }
 
     public int divide(int a, int b) {
-        if (b == 0)
+        if (b == 0) {
             throw new ArithmeticException("Cannot divide by zero");
-
+        }
         return a / b;
+    }
+
+    // Deliberate code-quality issue for demonstration
+    public void unusedMethod() {
+        int unusedVariable = 100;
+        System.out.println("Demo method");
     }
 }
