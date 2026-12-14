@@ -3,6 +3,8 @@ package com.example;
 
 public class Calculator {
 
+    // TODO: Fix this temporary code-quality issue
+
     public int add(int a, int b) {
         return a + b;
     }
